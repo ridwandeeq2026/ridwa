@@ -1,0 +1,40 @@
+*{
+background-color: rgb(123, 172, 185);
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+
+}
+  
+  
+  
+h1{
+    background-color: rgb(207, 199, 215);
+    color: black;
+    text-align: center;
+
+}
+h2{
+    background-color: blueviolet;
+    color: white;
+    text-align: center;
+}
+h3,p{
+background-color: beige;
+color: aqua;
+text-align: center;
+
+
+}
+#focos{
+background-color: rgb(202, 202, 76);
+color: black;
+text-align: center;
+}
+.najah{
+background-color: blue;
+color: aqua;
+text-align: center   ;
+}

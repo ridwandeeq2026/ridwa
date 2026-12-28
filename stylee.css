@@ -1,0 +1,54 @@
+
+*{
+background-color: rgb(140, 178, 91)
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+
+h1{
+background-color: black;
+color: beige;
+text-align: center;
+
+}
+.it{
+    background-color: rebeccapurple;
+color: beige;
+text-align: center;
+
+
+}
+#najah{
+background-color: beige;
+color: brown;
+text-align: center;
+
+
+}
+#focos{
+background-color: aqua;
+color: blueviolet;
+text-align: center;
+
+
+
+}
+h2,h3{
+background-color: black;
+color: blue;
+text-align: center;
+
+}
+footer>p{
+background-color: burlywood;
+color: brown;
+text-align: center;
+font-size: large;
+
+
+
+}
