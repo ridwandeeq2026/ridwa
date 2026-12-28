@@ -9,24 +9,40 @@ body {
     background-color: #f2f5f8;
     color: #333;
 }
-
-header {
-    background-color: #123456;
+.hero {
+    background-color: #172536;
     color: white;
-    text-align: center;
-    padding: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 60px 20px;
 }
 
-header h1 {
-    font-size: 35px;
+.hero img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid #3987d6;
 }
+
+.hero-text h1 {
+    font-size: 40px;
+}
+
+.hero-text h2 {
+    font-size: 22px;
+}
+
+
+
 
 nav {
     background-color: white;
     text-align: center;
     padding: 18px;
 }
-
 nav a {
     text-decoration: none;
     color: #123456;
